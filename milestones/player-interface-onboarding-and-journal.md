@@ -10,8 +10,6 @@
 - 🟢 Character Sheet
 - 🟢 Inventory and Equipment UI
 - 🟢 Shop Menus
-- 🟢 Map Loading Screen
-- 🟠 Weather HUD
 - 🟠 Party Portraits
 - 🟠 Character Creation
 - 🟠 Appearance Selection

@@ -13,11 +13,9 @@
 - 🟠 Sourced Rumours and Retelling
 - 🟠 Knowledge-Limited Facts
 - 🟠 Notable World Events
-- 🟠 Reputation by Settlement
-- 🟠 Reputation by Alias
+- 🟠 Reputation by Settlement and Alias
 - 🟠 Reputation Recommendations
 - 🟠 Reputation and Commissions
-- 🟠 Reputation Contribution Tooltips
 - 🟠 Learned Reputation in People
 - 🔴 General Emergent Quest Generation
 - 🔴 Multi-Stage Quest Chains

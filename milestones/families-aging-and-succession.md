@@ -14,4 +14,3 @@
 - 🔴 Player Heir Succession
 - 🔴 Burial Traditions
 - 🔴 Procedural Heraldry
-- 🔴 Coat-of-Arms Editor

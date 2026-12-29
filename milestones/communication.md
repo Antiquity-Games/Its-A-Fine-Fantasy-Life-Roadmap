@@ -8,10 +8,7 @@
 
 - 🟠 Conversation Deck
 - 🟠 Emotion Cards and Topics
-- 🟠 Conversation Initiative
 - 🟠 Dynamic Dialogue Memory
-- 🟠 Conversation Tokens
-- 🟠 Dialogue Difficulty Checks
 - 🟠 NPC-Initiated Conversations
 - 🟠 Personality-Driven Dialogue
 - 🟠 Introductions and Name Learning

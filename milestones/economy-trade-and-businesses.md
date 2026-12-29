@@ -6,17 +6,14 @@
 
 🟢 Playable · 🟠 In development or awaiting playtesting · 🔴 Planned
 
-- 🟢 Finite Shop Stock
 - 🟢 Buying and Selling
 - 🟢 Employment and Wages
 - 🟠 Work Shifts and Tasks
 - 🟠 Work Attendance and Performance
-- 🟠 Customer Service and Missed Sales
 - 🟠 Business Founding
 - 🟠 Business Management
 - 🟠 Hiring and Recruitment
 - 🟠 Staffed Shop Counters
-- 🟠 Stock Preferences
 - 🟠 Weekly Markets
 - 🟠 Supply Agreements
 - 🟠 Commercial Production Orders

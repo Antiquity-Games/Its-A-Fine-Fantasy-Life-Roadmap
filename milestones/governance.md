@@ -6,16 +6,12 @@
 
 🟢 Playable · 🟠 In development or awaiting playtesting · 🔴 Planned
 
-- 🟠 Governor Residences
 - 🟠 Household Employees
 - 🟠 Paid Civic Officers
 - 🟠 Guard Posts and Patrols
-- 🟠 Population-Based Guard Staffing
 - 🟠 Public Hearings
 - 🟠 Civic Noticeboards
-- 🟠 Testimony and Objections
 - 🟠 Actionable Petitions
-- 🟠 Housing Offers
 - 🟠 Civic Ordinances
 - 🟠 Weekly Tax Collection
 - 🟠 Socage and Stewardry
@@ -33,10 +29,8 @@
 - 🟠 Production Mandates
 - 🟠 Civic Treasury Forecasts
 - 🟠 Public Relief Procurement
-- 🟠 Civic Warehouses
 - 🟠 Enterprise Grants
 - 🟠 Governor Confidence
-- 🟠 Individual Governor Trust
 - 🟠 Civil Protest
 - 🔴 Personal Customs Declarations
 - 🔴 Revolts and Combat Succession

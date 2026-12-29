@@ -11,5 +11,3 @@
 - 🟠 Detailed and Background Simulation
 - 🟠 NPC Work and Leisure
 - 🟠 NPC Needs Scheduling
-- 🟠 Off-Screen Travel Continuity
-- 🟠 Warm-Up Simulation

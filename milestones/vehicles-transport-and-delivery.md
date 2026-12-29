@@ -10,7 +10,6 @@
 - 🟠 Customer Orders and Collection
 - 🟠 Doorstep Delivery
 - 🟠 Civic Caravans
-- 🟠 Named Buyers and Escorts
 - 🔴 Courier Employment
 - 🔴 Mounts and Riding
 - 🔴 Carts and Wagons

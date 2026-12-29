@@ -11,7 +11,6 @@
 - 🟠 Theft and Missing Property
 - 🟠 Suspicion and Trespass
 - 🟠 Witness Reports and Searches
-- 🟠 NPC Stealth Decisions
 - 🟠 Investigation and Evidence
 - 🟠 Criminal Hearings
 - 🟠 Fines and Market Exclusion

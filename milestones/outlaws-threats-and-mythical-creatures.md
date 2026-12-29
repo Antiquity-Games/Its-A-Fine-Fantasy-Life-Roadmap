@@ -15,7 +15,5 @@
 - 🟠 Lawfulness Intelligence Map
 - 🟠 Ambushes and Cargo Theft
 - 🟠 Camp Raids
-- 🟠 Campsite Supply and Upkeep
 - 🔴 Ghosts and Hauntings
-- 🔴 Poltergeists
 - 🔴 Mythical Creature Encounters
