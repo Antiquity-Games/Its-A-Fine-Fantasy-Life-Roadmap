@@ -19,3 +19,7 @@
 - 🟠 Combat Morale and Reactions
 - 🟠 Physical Damage Types
 - 🟠 Armour Wear and Breakage
+- 🔴 Special Attacks
+- 🔴 Magic Attacks
+- 🔴 Thrown Weapons
+- 🔴 Thrown Items
