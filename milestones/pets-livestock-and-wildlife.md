@@ -9,6 +9,11 @@
 - 🟢 Wildlife Species
 - 🟢 Fleeing Quarry
 - 🟢 Hunting and Carcass Recovery
-- 🔴 Wildlife Population Ecology
+- 🟢 Prey-Predator Behaviour
+- 🟢 Predator-Human Behaviour
+- 🟠 Wildlife Population Ecology
+- 🟠 Predator-Human Wilderness Attacks
+- 🟠 Predator-Human Settlement Attacks
+- 🔴 Notorious Beast Hunting Parties
 - 🔴 Pets and Animal Training
 - 🔴 Livestock and Breeding
