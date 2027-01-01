@@ -19,5 +19,7 @@
 - 🟠 Fog of War
 - 🟠 Tile Discovery
 - 🟠 Knowledge-Based Map Markers
+- 🟠 Illustrated Settlements and Specialist Sites
+- 🟠 Zoom-Aware Settlement and Nation Labels
 - 🟠 Wilderness and Tunnel Minimap
 - 🟠 Property and Room Access
